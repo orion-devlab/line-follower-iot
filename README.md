@@ -895,6 +895,6 @@ Contoh: `ST:ON,AUTO,010`.
 Laboratorium Teknik Fisika I
 Teknik Fisika, Institut Teknologi Sumatera (ITERA)
 
-*Tugas Besar Sistem Kendali dan IoT*
+*Tugas Besar Laboratorium Teknik Fisika I*
 
 </div>
